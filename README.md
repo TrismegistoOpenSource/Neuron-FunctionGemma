@@ -41,4 +41,6 @@ Check a file against `SHA256SUMS.txt` with `shasum -a 256 <file>`. The signature
 
 ## License
 
+Full texts: [LICENSE](LICENSE) (Gemma Terms of Use), [PROHIBITED-USE-POLICY.txt](PROHIBITED-USE-POLICY.txt), [NOTICE](NOTICE) and [MODIFICATIONS.txt](MODIFICATIONS.txt).
+
 Gemma is provided under and subject to the [Gemma Terms of Use](https://ai.google.dev/gemma/terms). By using or redistributing this model you accept those terms, including the [Prohibited Use Policy](https://ai.google.dev/gemma/prohibited_use_policy). The original model is by Google DeepMind; this is a modified version and is not endorsed by Google.

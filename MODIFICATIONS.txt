@@ -1,0 +1,6 @@
+This model is a modified version of FunctionGemma 270M by Google DeepMind.
+
+Changes made by Trismegisto Open Source:
+- fine-tuned with LoRA (adapter 08) for the 21 commands of Neuron, in Italian, English, Spanish, French and German;
+- adapter merged into the original weights;
+- exported as GGUF, F16.
